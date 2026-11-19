@@ -4,6 +4,10 @@
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
+> ⚠️ **Name collision**: the npm package `dsh-backup` (0.1.1, by wntediluvian) is a **different, unrelated plugin**. This one ships from GitHub only.
+>
+> ⚠️ **同名包提示**：npm 上的 `dsh-backup`（0.1.1，作者 wntediluvian）**是另一个插件，不是本项目**。本项目只从 GitHub 安装。
+
 *Unofficial project: independently developed and maintained by a community member, not an official DeepSeek product.*
 
 Automated backups of your DSH data — sessions, profile config and any custom directories — packed into `.zip` archives with scheduled or manual runs and automatic rotation.

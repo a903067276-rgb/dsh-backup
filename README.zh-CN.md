@@ -4,6 +4,10 @@
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
+> ⚠️ **Name collision**: the npm package `dsh-backup` (0.1.1, by wntediluvian) is a **different, unrelated plugin**. This one ships from GitHub only.
+>
+> ⚠️ **同名包提示**：npm 上的 `dsh-backup`（0.1.1，作者 wntediluvian）**是另一个插件，不是本项目**。本项目只从 GitHub 安装。
+
 *非官方项目：社区成员独立开发维护，非 DeepSeek 官方产品。*
 
 DSH 数据自动备份——会话记录、配置文件与自定义目录打包成 `.zip`，支持定时与手动备份、自动轮转。
